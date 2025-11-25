@@ -1,0 +1,20 @@
+{
+  "dependencies": {
+    "node-telegram-bot-api": "^0.61.0",
+    "axios": "^1.8.2",
+    "crypto": "^1.0.1",
+    "readline-sync": "^1.4.10",
+    "ssh2": "^1.16.0"
+  },
+  "name": "Andrax C2 Telegram",
+  "version": "1.0.0",
+  "main": "index.js",
+  "devDependencies": {},
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "AndraxC2 ÆTHEROVOID 2024",
+  "license": "M-IT",
+  "description": "C2 Tools bot telegram for ddos"
+}
